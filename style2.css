@@ -1,0 +1,260 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color:white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    max-width: 1000px;
+    padding: 20px;
+    position: relative;
+    margin: 0 auto;
+}
+.contenedor {
+    box-sizing: border-box; /* <--- Agregá esto */
+    max-width: 800px;
+    width: 100%;
+    background-color: rgba(255, 253, 208, 1.0);
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(240, 210, 210, 0.1);
+    margin: 0 auto;
+}
+header {
+    position: relative;
+    display: flex;                 
+    flex-direction: column; 
+    justify-content: center;       
+    align-items: center;         
+    border: none;
+    margin-bottom: 10px;
+    width: 100%;
+    min-height: 40px; 
+    background-color:rgba(226, 114, 91, 1.0);
+    border-radius: 15px;
+    padding-top: 80px; 
+    margin: 0 auto;
+    box-sizing: border-box;
+}
+header img{
+    width: 100px;
+    border-radius: 50%;
+    transform: translateY(60px);
+    padding-top: 0;
+    border: solid 5px white;
+}
+.cuerpocv {
+    padding-top: 10px;
+}
+h1 {
+    font-size: 2.5em;
+    color: #333;
+}
+.profesion {
+    font-size: 1.2em;
+    color: #666;
+    margin: 5px 0;
+    font-weight: bold;
+}
+.contacto {
+    color: #f10962;
+    font-size: 20px;
+    font-weight: bold;
+}
+hr {
+    border: 0;
+    height: 10px;
+    background: linear-gradient(to right, transparent, rgba(209, 161, 147, 1), transparent);
+    margin: 20px 0;
+}
+h2 {
+    font-size: 1.5em;
+    color: #2c3e50;
+    border-bottom: 2px solid #3498db;
+    padding-bottom: 5px;
+    margin-bottom: 15px;
+}
+p {
+    font-weight: bold ;
+}
+.perfil p {
+    color: #555;
+    line-height: 1.6;
+    border: none;
+    background-color: rgba(209, 161, 147, 1);
+    width: 100%;
+    height: 100%;
+    padding: 5px 5px;
+    line-height: 1.4; 
+    display: flex;
+    text-align: left;
+    align-items: center;
+}
+.elementos h3{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.cuerpocv h2 {
+    margin-top: 20px;
+    color: blue;
+}
+.experiencia .item, .educacion .item {
+    margin-bottom: 20px;
+}
+.experiencia {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr) ;
+    width: 100%;   
+}
+.elementos {
+    padding: 15px;
+    padding-left: 0;
+}
+.elementos h3 {
+    width: 100%;
+    height: 100%;
+}
+.experiencia h3 {
+    font-size: 17px;
+    color: #2c3e50;
+    border: none;
+    background-color:  rgba(209, 161, 147, 1);
+    height: 100%;
+    padding: 8px 15px;
+    display: flex;
+    justify-content: left;
+    align-items: center;
+}
+.educacion h3 {
+    width: 100%;
+    height: 100%;
+    background-color: rgba(209, 161, 147, 1);
+    padding: 15px;
+}
+.educacion p {
+    margin: 15px 5px;
+}
+.fecha {
+    color: #3498db;
+    font-weight: bold;
+    margin: 5px 0;
+}
+ul {
+    list-style-position: inside;
+    color: #555;
+}
+.lista-habilidades {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    list-style: none;
+}
+.lista-habilidades li {
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    background-color: #3498db;
+    color: white;
+    padding: 5px;
+    border-radius: 20px;
+    font-size: 0.9em;
+    
+}
+@media (max-width: 800px) {
+    .contenedor{
+        flex-direction: column;
+    }
+    .header{
+        display: flex;                 
+        flex-direction: column; 
+        justify-content: center;       
+        align-items: center;         
+    }
+}
+@media (min-width: 600px) {
+  .lista-habilidades {
+    display: flex; /* Los pone en fila */
+    padding: 0;
+    list-style: none;
+    width: 100%;
+  }
+
+  .lista-habilidades li {
+    flex: 1; /* Hace que cada uno ocupe el mismo ancho disponible */
+    text-align: center; /* Opcional: centra el texto dentro de cada bloque */
+  }
+}
+@media (max-width: 600px){
+    .experiencia{
+        grid-template-columns: repeat(1, 1fr) ;
+    }
+}
+@media (max-width: 600px){
+    .lista-habilidades{
+        display: grid;
+        grid-template-columns: repeat(2,1fr);
+    }
+}
+@media (max-width: 606px) {
+    header .contacto{
+        font-size: 19px;
+    }
+}
+@media (max-width: 580px) {
+    header .contacto{
+        font-size: 18px;
+    }
+}
+@media (max-width: 660px) {
+    .laburo1 h3 {
+        font-size: 16px;
+    }
+    .laburo2 h3 {
+        font-size: 16px;
+    }
+}
+@media (max-width: 300px) {
+    .lista-habilidades {
+        display: grid;
+        grid-template-columns: 1fr; /* Una sola columna */
+        grid-template-rows: repeat(4, auto); /* Cuatro filas automáticas */
+    }
+    .laburo1 h3 {
+        font-size: 15px;
+    }
+    .laburo2 h3 {
+        font-size: 15px;
+    }
+}
+@media (max-width: 365px) {
+    h1 {
+        font-size: 2.3em;
+    }
+}
+@media (max-width: 343px) {
+    h1 {
+        font-size: 2em;
+    }
+}
+@media (max-width: 310px) {
+    h1 {
+        font-size: 1.7em;
+    }
+    .contacto {
+        font-size: 16px;
+    }
+}
+@media (max-width: 285px) {
+    h1 {
+        font-size: 1.6em;
+    }
+    .contacto {
+        font-size: 10px;
+    }
+}
